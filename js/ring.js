@@ -5,7 +5,7 @@
   const lb = document.querySelector('.lightbox');
   const lbMedia = lb ? lb.querySelector('.lightbox-media') : null;
   const lbCap = lb ? lb.querySelector('.lightbox-cap') : null;
-  const MIN_CARDS = 6;      // short lists are repeated so the ring stays full
+  const MIN_CARDS = 6;      // short lists are repeated whole so the ring stays full and copies never sit side by side
   const AUTO_SPEED = 3.2;   // degrees per second of idle drift
 
   function openLightbox(card){
@@ -118,7 +118,7 @@
     const realN = originals.length;
     if(!realN) return;
     let k = 0;
-    while(track.children.length < MIN_CARDS){
+    while(track.children.length < MIN_CARDS || track.children.length % realN){
       const c = originals[k % realN].cloneNode(true);
       c.dataset.clone = '1';
       c.setAttribute('aria-hidden', 'true');
