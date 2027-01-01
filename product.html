@@ -144,9 +144,13 @@
   .look.tall{ aspect-ratio: 3/4; }
   .look.wide{ aspect-ratio: 4/3.1; }
   .look.square{ aspect-ratio: 1/1; }
+  .look.portrait{ aspect-ratio: 4/5; }
+  .look-row.even{ grid-template-columns: 1fr 1fr; height: auto; } /* keep full frames, no cropping */
+  .look-row.even > .look.square{ aspect-ratio: 1/1 !important; height: auto; }
+  .look-row.even > .look.portrait{ aspect-ratio: 4/5 !important; height: auto; }
 
   @media (max-width: 760px){
-    .look-row, .look-row.rev{ grid-template-columns: 1fr; }
+    .look-row, .look-row.rev, .look-row.even{ grid-template-columns: 1fr; }
     .look-row.rev .look:first-child{ order:0; }
     .look-caption{ opacity:1; transform:none; }
   }
@@ -203,8 +207,8 @@
   <div class="page-hero-top">
     <h1>Предметная<br>съёмка</h1>
     <div class="page-meta">
-      6 кейсов · 19 сцен<br>
-      Одежда · Интерьер · Детская одежда · Питание<br>
+      8 кейсов · 25 сцен<br>
+      Одежда · Аксессуары · Уход · Интерьер · Питание<br>
       Nano Banana Pro × GPT Image 2.5
     </div>
   </div>
@@ -256,6 +260,35 @@
 </section>
 
 <section class="case-band reveal" style="margin-top:110px; padding-top:50px; border-top:1px solid var(--line);">
+  <h2>Кейс: Nordly — городской рюкзак</h2>
+  <span class="case-tag">4 сцены · концепт-бренд</span>
+</section>
+
+<section class="spread">
+  <div class="look-row even reveal">
+    <div class="look square"><img src="assets/product/nordly-01.webp" alt="Nordly — Студия, главный кадр" loading="lazy" decoding="async"><div class="look-caption"><span class="num">Сцена 01</span><span class="loc">Студия, главный кадр</span></div></div>
+    <div class="look square"><img src="assets/product/nordly-02.webp" alt="Nordly — Инфографика для карточки" loading="lazy" decoding="async"><div class="look-caption"><span class="num">Сцена 02</span><span class="loc">Инфографика для карточки</span></div></div>
+  </div>
+
+  <div class="look-row even reveal">
+    <div class="look portrait"><img src="assets/product/nordly-03.webp" alt="Nordly — В городе, на модели" loading="lazy" decoding="async"><div class="look-caption"><span class="num">Сцена 03</span><span class="loc">В городе, на модели</span></div></div>
+    <div class="look portrait"><img src="assets/product/nordly-04.webp" alt="Nordly — В офисе, с ноутбуком" loading="lazy" decoding="async"><div class="look-caption"><span class="num">Сцена 04</span><span class="loc">В офисе, с ноутбуком</span></div></div>
+  </div>
+</section>
+
+<section class="case-band reveal" style="margin-top:90px; padding-top:50px; border-top:1px solid var(--line);">
+  <h2>Кейс: Rest Day — уход за волосами</h2>
+  <span class="case-tag">2 сцены · линейка из 5 средств</span>
+</section>
+
+<section class="spread">
+  <div class="look-row even reveal">
+    <div class="look square"><img src="assets/product/restday-01.webp" alt="Rest Day — В ванной, лайфстайл" loading="lazy" decoding="async"><div class="look-caption"><span class="num">Сцена 01</span><span class="loc">В ванной, лайфстайл</span></div></div>
+    <div class="look square"><img src="assets/product/restday-02.webp" alt="Rest Day — Белый фон, маркетплейс" loading="lazy" decoding="async"><div class="look-caption"><span class="num">Сцена 02</span><span class="loc">Белый фон, маркетплейс</span></div></div>
+  </div>
+</section>
+
+<section class="case-band reveal" style="margin-top:90px; padding-top:50px; border-top:1px solid var(--line);">
   <h2>Кейс: Babylon Store — сафари-костюм</h2>
   <span class="case-tag">6 сцен · 1 товар</span>
 </section>
